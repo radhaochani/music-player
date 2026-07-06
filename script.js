@@ -1,4 +1,4 @@
-// 1. Array of 4 Songs with Data & Lyrics
+
 const songs = [
     {
         name: 'song', 
@@ -120,19 +120,19 @@ function loadSong(song) {
     title.innerText = song.title;
     artist.innerText = song.artist;
     if (song.name === 'song') {
-        audio.src = 'khat.mp3'; // Aapka pehla gaana (khat.mp3)
+        audio.src = 'khat.mp3'; 
     } 
     else if (song.name === 'song2') {
-        audio.src = 'jeene_laga_hoon.mp3'; // Doosra gaana
+        audio.src = 'jeene_laga_hoon.mp3'; 
     } 
     else if (song.name === 'song3') {
-        audio.src = 'Kalank.mp3'; // Teesra gaana
+        audio.src = 'Kalank.mp3'; 
     } 
     else if (song.name === 'song4') {
-        audio.src = 'DEPARTURE_LANE.mp3'; // Chautha gaana
+        audio.src = 'DEPARTURE_LANE.mp3'; 
     }
 
-    // Clear and generate lyrics
+
     lyricsContainer.innerHTML = '';
     song.lyrics.forEach((line, index) => {
         const p = document.createElement('p');
